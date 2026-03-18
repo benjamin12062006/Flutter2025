@@ -1,0 +1,28 @@
+name: teslo_shop
+description: A new Flutter project.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  dio: ^5.3.0  # Última estable (manejo HTTP avanzado)
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.9  # State management moderno
+  go_router: ^12.0.0  # Navegación declarativa
+  google_fonts: ^5.0.0  # Fuentes Google actualizadas
+
+dev_dependencies:
+  flutter_lints: ^3.0.0  # Lints para mejores prácticas
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/loaders/
+    - assets/images/
+    - google_fonts/montserrat_alternates/

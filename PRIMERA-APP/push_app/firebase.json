@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "notification1fluter",
+          "appId": "1:157590348889:android:7c94fad5f486b898bc7d48",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "notification1fluter",
+          "appId": "1:157590348889:ios:ad66122564b9321dbc7d48",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "notification1fluter",
+          "appId": "1:157590348889:ios:b566167a79c3f75bbc7d48",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "notification1fluter",
+          "configurations": {
+            "android": "1:157590348889:android:7c94fad5f486b898bc7d48",
+            "ios": "1:157590348889:ios:ad66122564b9321dbc7d48",
+            "macos": "1:157590348889:ios:b566167a79c3f75bbc7d48",
+            "web": "1:157590348889:web:6e496b4cbdf1b720bc7d48",
+            "windows": "1:157590348889:web:06df70c2c4d7db1dbc7d48"
+          }
+        }
+      }
+    }
+  }
+}

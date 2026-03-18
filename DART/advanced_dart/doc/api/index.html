@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="advanced_dart API docs, for the Dart programming language.">
+  <title>advanced_dart - Dart API docs</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="static-assets/github.css?v1">
+  <link rel="stylesheet" href="static-assets/styles.css?v1">
+  <link rel="icon" href="static-assets/favicon.png?v1">
+  
+</head>
+
+<body data-base-href="" data-using-base-href="false" class="light-theme">
+<div id="overlay-under-drawer"></div>
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li class="self-crumb">advanced_dart package</li>
+  </ol>
+  <div class="self-name">advanced_dart</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <button class="toggle" id="theme-button" title="Toggle between light and dark mode" aria-label="Light and dark mode toggle">
+    <span id="dark-theme-button" class="material-symbols-outlined" aria-hidden="true">
+      dark_mode
+    </span>
+    <span id="light-theme-button" class="material-symbols-outlined" aria-hidden="true">
+      light_mode
+    </span>
+  </button>
+</header>
+<main>
+  <div id="dartdoc-main-content" class="main-content">
+      
+<section class="desc markdown">
+  <h1 id="-dart-avanzado--gua-de-estudio-modular">🎓 Dart Avanzado — Guía de Estudio Modular</h1>
+<p>Proyecto didáctico que demuestra <strong>13 conceptos avanzados de Dart</strong> organizados en módulos independientes con documentación extensa para estudio.</p>
+<hr>
+<h2 id="-cmo-ejecutar">🚀 Cómo ejecutar</h2>
+<pre class="language-bash"><code class="language-bash">cd advanced_dart
+dart run main.dart
+</code></pre>
+<hr>
+<h2 id="-orden-de-lectura-recomendado">📖 Orden de lectura recomendado</h2>
+<p>Lee los módulos en orden numérico. Cada uno construye sobre los anteriores.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Archivo</th>
+<th>Concepto</th>
+<th align="center">Dificultad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td><code>01_result.dart</code></td>
+<td><strong>Sealed Classes</strong> — Tipos cerrados, pattern matching exhaustivo</td>
+<td align="center">⭐⭐</td>
+</tr>
+<tr>
+<td>02</td>
+<td><code>02_repository.dart</code></td>
+<td><strong>Bounded Generics</strong> — Restricciones de tipo en genéricos</td>
+<td align="center">⭐⭐⭐</td>
+</tr>
+<tr>
+<td>03</td>
+<td><code>03_auditable_mixin.dart</code></td>
+<td><strong>Mixins con <code>on</code></strong> — Composición restringida</td>
+<td align="center">⭐⭐⭐</td>
+</tr>
+<tr>
+<td>04</td>
+<td><code>04_user.dart</code></td>
+<td><strong>Extension Types</strong> + Modelo inmutable con <code>copyWith</code></td>
+<td align="center">⭐⭐</td>
+</tr>
+<tr>
+<td>05</td>
+<td><code>05_extensions.dart</code></td>
+<td><strong>Extension Methods</strong> — Añadir métodos a tipos existentes</td>
+<td align="center">⭐⭐</td>
+</tr>
+<tr>
+<td>06</td>
+<td><code>06_vec2.dart</code></td>
+<td><strong>Operator Overloading</strong> + Records y destructuración</td>
+<td align="center">⭐⭐</td>
+</tr>
+<tr>
+<td>07</td>
+<td><code>07_pipeline.dart</code></td>
+<td><strong>Typedef</strong> + Funciones de primer orden + Pipeline funcional</td>
+<td align="center">⭐⭐⭐</td>
+</tr>
+<tr>
+<td>08</td>
+<td><code>08_cache.dart</code></td>
+<td><strong>Factory Constructor</strong> + Patrón Singleton</td>
+<td align="center">⭐⭐</td>
+</tr>
+<tr>
+<td>09</td>
+<td><code>09_event_bus.dart</code></td>
+<td><strong>Streams</strong> + Async Generators (<code>async*</code> / <code>yield</code>)</td>
+<td align="center">⭐⭐⭐</td>
+</tr>
+<tr>
+<td>10</td>
+<td><code>10_service_locator.dart</code></td>
+<td><strong>Inyección de Dependencias</strong> — Service Locator manual</td>
+<td align="center">⭐⭐⭐</td>
+</tr>
+<tr>
+<td>11</td>
+<td><code>11_user_repository.dart</code></td>
+<td><strong>Implementación concreta</strong> — Composición de todo lo anterior</td>
+<td align="center">⭐⭐</td>
+</tr>
+<tr>
+<td>12</td>
+<td><code>12_create_user_usecase.dart</code></td>
+<td><strong>Use Case</strong> — Clean Architecture, lógica de negocio aislada</td>
+<td align="center">⭐⭐⭐</td>
+</tr>
+<tr>
+<td>🚀</td>
+<td><code>main.dart</code></td>
+<td><strong>Orquestación</strong> — Todo conectado en un programa funcional</td>
+<td align="center">⭐</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="-arquitectura-del-proyecto">🏗️ Arquitectura del proyecto</h2>
+<pre class="language-dart"><code>advanced_dart/
+├── 01_result.dart              ← CAPA: Dominio (tipos base)
+├── 02_repository.dart          ← CAPA: Dominio (contratos)
+├── 03_auditable_mixin.dart     ← CAPA: Dominio (cross-cutting)
+├── 04_user.dart                ← CAPA: Dominio (entidades)
+├── 05_extensions.dart          ← CAPA: Utilidades
+├── 06_vec2.dart                ← CAPA: Utilidades (matemáticas)
+├── 07_pipeline.dart            ← CAPA: Utilidades (funcional)
+├── 08_cache.dart               ← CAPA: Infraestructura
+├── 09_event_bus.dart           ← CAPA: Infraestructura
+├── 10_service_locator.dart     ← CAPA: Infraestructura (DI)
+├── 11_user_repository.dart     ← CAPA: Datos (implementación)
+├── 12_create_user_usecase.dart ← CAPA: Aplicación (casos de uso)
+├── main.dart                   ← Punto de entrada
+└── README.md                   ← Esta guía
+</code></pre>
+<hr>
+<h2 id="-principios-de-cdigo-limpio-aplicados">🧠 Principios de código limpio aplicados</h2>
+<ul>
+<li><strong>Inmutabilidad</strong>: <code>User</code>, <code>Vec2</code>, <code>Pipeline</code> son inmutables.</li>
+<li><strong>Separación de responsabilidades</strong>: Cada archivo = un concepto.</li>
+<li><strong>Composición &gt; herencia</strong>: Mixins + inyección de dependencias.</li>
+<li><strong>Tipado fuerte</strong>: Todo tiene tipos, sin <code>dynamic</code>.</li>
+<li><strong>Nombres descriptivos</strong>: Sin abreviaciones crípticas.</li>
+<li><strong>Documentación</strong>: Cada clase y método tiene <code>///</code> doc comments.</li>
+</ul>
+</section>
+
+
+      <section class="summary">
+          <h2>Libraries</h2>
+        <dl>
+          <dt id="01_result">
+  <span class="name"><a href="01_result/">01_result</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="02_repository">
+  <span class="name"><a href="02_repository/">02_repository</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="03_auditable_mixin">
+  <span class="name"><a href="03_auditable_mixin/">03_auditable_mixin</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="04_user">
+  <span class="name"><a href="04_user/">04_user</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="05_extensions">
+  <span class="name"><a href="05_extensions/">05_extensions</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="06_vec2">
+  <span class="name"><a href="06_vec2/">06_vec2</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="07_pipeline">
+  <span class="name"><a href="07_pipeline/">07_pipeline</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="08_cache">
+  <span class="name"><a href="08_cache/">08_cache</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="09_event_bus">
+  <span class="name"><a href="09_event_bus/">09_event_bus</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="10_service_locator">
+  <span class="name"><a href="10_service_locator/">10_service_locator</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="11_user_repository">
+  <span class="name"><a href="11_user_repository/">11_user_repository</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="12_create_user_usecase">
+  <span class="name"><a href="12_create_user_usecase/">12_create_user_usecase</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="advanced_dart">
+  <span class="name"><a href="advanced_dart/">advanced_dart</a></span> 
+
+</dt>
+<dd>Librería de conceptos avanzados de Dart + Código Limpio.
+</dd>
+
+        </dl>
+      </section>
+  </div> <!-- /.main-content -->
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li class="self-crumb">advanced_dart package</li>
+</ol>
+
+    <h5 class="hidden-xs"><span class="package-name">advanced_dart</span> <span class="package-kind">package</span></h5>
+    <ol>
+      <li class="section-title">Libraries</li>
+      <li><a href="01_result/">01_result</a></li>
+      <li><a href="02_repository/">02_repository</a></li>
+      <li><a href="03_auditable_mixin/">03_auditable_mixin</a></li>
+      <li><a href="04_user/">04_user</a></li>
+      <li><a href="05_extensions/">05_extensions</a></li>
+      <li><a href="06_vec2/">06_vec2</a></li>
+      <li><a href="07_pipeline/">07_pipeline</a></li>
+      <li><a href="08_cache/">08_cache</a></li>
+      <li><a href="09_event_bus/">09_event_bus</a></li>
+      <li><a href="10_service_locator/">10_service_locator</a></li>
+      <li><a href="11_user_repository/">11_user_repository</a></li>
+      <li><a href="12_create_user_usecase/">12_create_user_usecase</a></li>
+      <li><a href="advanced_dart/">advanced_dart</a></li>
+</ol>
+
+  </div>
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div>
+</main>
+<footer>
+  <span class="no-break">
+    advanced_dart
+      1.0.0+1
+  </span>
+  
+</footer>
+
+
+<script src="static-assets/highlight.pack.js?v1"></script>
+<script src="static-assets/docs.dart.js"></script>
+
+</body>
+</html>
+

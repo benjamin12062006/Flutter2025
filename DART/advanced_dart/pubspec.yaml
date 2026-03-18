@@ -1,0 +1,11 @@
+name: advanced_dart
+description: A new Dart project exploring advanced concepts.
+version: 1.0.0+1
+publish_to: "none"
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+
+dev_dependencies:

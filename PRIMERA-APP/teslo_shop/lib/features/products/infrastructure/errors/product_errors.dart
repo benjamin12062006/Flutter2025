@@ -1,0 +1,3 @@
+
+
+class ProductNotFoundError implements Exception {}
